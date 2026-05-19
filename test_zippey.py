@@ -117,5 +117,8 @@ class TestZippey(unittest.TestCase):
     def tearDownClass(self):
         shutil.rmtree(self.temp_dir)
 
+
 if __name__ == '__main__':
     unittest.main()
+
+# Test line containing special symbols like "°"
